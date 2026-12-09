@@ -967,6 +967,18 @@ html:not(.js) .closed{display:none}
 /* ---- Venue ---- */
 .venue-name{margin:1.2rem 0 0;font-family:var(--serif);font-size:1.8rem;font-weight:500;color:var(--maroon)}
 .venue-addr{margin:.25rem 0 0;font-size:.85rem;letter-spacing:.04em;line-height:1.55}
+.reach{margin:1.8rem auto 0;max-width:400px;padding:1.1rem .9rem;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid rgba(214,173,87,.35);text-align:left}
+.reach-title{margin:0 0 .4rem;font-family:var(--serif);font-size:1.25rem;font-weight:600;color:var(--maroon);text-align:center}
+.reach-note{margin:0 0 .75rem;font-size:.8rem;line-height:1.5;color:#4C2A2D;text-align:center}
+.reach-table{width:100%;border-collapse:collapse;font-size:.76rem;line-height:1.4;color:#5A383B}
+.reach-table th{padding:0 .35rem .5rem;font-weight:600;font-size:.72rem;letter-spacing:.03em;color:var(--maroon);text-align:left;vertical-align:bottom;border-bottom:1px solid rgba(214,173,87,.4)}
+.reach-table td{padding:.55rem .35rem;vertical-align:top;border-top:1px solid rgba(214,173,87,.22)}
+.reach-table th:first-child,.reach-table td:first-child{padding-left:0;width:30%}
+.reach-table th:nth-child(2),.reach-table td:nth-child(2){width:29%}
+.reach-table th:last-child,.reach-table td:last-child{padding-right:0}
+.reach-table strong{display:block;color:var(--maroon);font-weight:600}
+.reach-table em{display:block;font-style:italic;font-weight:400;font-size:.7rem;color:#8A5A3B}
+.reach-table b{font-weight:600;color:#4C2A2D}
 .map{
   margin:1.4rem 0 1.2rem;
   overflow:hidden;
