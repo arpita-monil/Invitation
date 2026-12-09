@@ -979,6 +979,8 @@ html:not(.js) .closed{display:none}
 .reach-table strong{display:block;color:var(--maroon);font-weight:600}
 .reach-table em{display:block;font-style:italic;font-weight:400;font-size:.7rem;color:#8A5A3B}
 .reach-table b{font-weight:600;color:#4C2A2D}
+.reach-bus{margin:.85rem 0 0;padding-top:.7rem;border-top:1px solid rgba(214,173,87,.4);font-size:.76rem;line-height:1.55;color:#4C2A2D;text-align:left}
+.reach-bus strong{color:var(--maroon);font-weight:600}
 .map{
   margin:1.4rem 0 1.2rem;
   overflow:hidden;
