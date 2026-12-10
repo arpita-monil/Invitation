@@ -349,9 +349,10 @@ html.sealed .nav{opacity:0;visibility:hidden}     /* not shown during the openin
 .family-hosts{                                /* the parents' names, set apart from the sentence */
   margin:.45rem 0 .5rem;
   font-family:var(--serif);
-  font-size:1.32rem;
+  font-size:clamp(1rem, 4.7vw, 1.32rem);
   font-weight:600;
   line-height:1.35;
+  white-space:nowrap;
   color:#B5483F;
 }
 .family-request{
@@ -1033,11 +1034,7 @@ html:not(.js) .closed{display:none}
 .rsvp-phone{margin:.15rem 0 0;font-size:.95rem;letter-spacing:.06em}
 .rsvp-phone a{color:var(--maroon);text-decoration:none}
 .rsvp-by{margin:1rem 0 0;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}
-.rsvp-actions{display:flex;flex-direction:column;align-items:center;gap:.55rem;margin-top:1.3rem}
-.rsvp-cue{margin:0;font-size:.82rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon)}
-#rsvp-wa{border-color:var(--gold);font-weight:600;animation:waPulse 2.4s ease-in-out infinite}
-@keyframes waPulse{0%,100%{box-shadow:0 0 0 0 rgba(214,173,87,.55)}50%{box-shadow:0 0 0 8px rgba(214,173,87,0)}}
-@media (prefers-reduced-motion:reduce){#rsvp-wa{animation:none}}
+.rsvp-actions{display:flex;flex-direction:column;align-items:center;gap:.8rem;margin-top:1.4rem}
 .rsvp-actions:empty{display:none}
 .rsvp-note{margin:1.3rem auto 0;max-width:28ch;font-size:.85rem;font-style:italic;opacity:.8}
 
